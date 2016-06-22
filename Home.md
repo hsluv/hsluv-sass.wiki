@@ -3,7 +3,7 @@
 Extends [Sass function documentation](http://sass-lang.com/documentation/Sass/Script/Functions.html).
 
 ```sass
-@import "node_modules/src/husl";
+@import "node_modules/husl-sass/src/husl";
 ```
 
 ####`- (Sass::Script::Value::Color) husl($hue, $saturation, $lightness)`
