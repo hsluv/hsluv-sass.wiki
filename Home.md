@@ -6,7 +6,7 @@ Extends [Sass function documentation](http://sass-lang.com/documentation/Sass/Sc
 @import "node_modules/husl-sass/src/husl";
 ```
 
-####`- (Sass::Script::Value::Color) husl($hue, $saturation, $lightness)`
+#### `- (Sass::Script::Value::Color) husl($hue, $saturation, $lightness)`
 
 ##### Parameters:
 
@@ -17,7 +17,7 @@ Extends [Sass function documentation](http://sass-lang.com/documentation/Sass/Sc
 ##### Returns:
 - (Sass::Script::Value::Color)
 
-####`- (Sass::Script::Value::Color) husla($hue, $saturation, $lightness, $alpha)`
+#### `- (Sass::Script::Value::Color) husla($hue, $saturation, $lightness, $alpha)`
 
 ##### Parameters:
 
@@ -30,7 +30,7 @@ Extends [Sass function documentation](http://sass-lang.com/documentation/Sass/Sc
 
 - (Sass::Script::Value::Color)
 
-####`- (Sass::Script::Value::Color) huslp($hue, $saturation, $lightness)`
+#### `- (Sass::Script::Value::Color) huslp($hue, $saturation, $lightness)`
 
 ##### Parameters:
 
@@ -42,7 +42,7 @@ Extends [Sass function documentation](http://sass-lang.com/documentation/Sass/Sc
 
 - (Sass::Script::Value::Color)
 
-####`- (Sass::Script::Value::Color) huslpa($hue, $saturation, $lightness, $alpha)`
+#### `- (Sass::Script::Value::Color) huslpa($hue, $saturation, $lightness, $alpha)`
 
 ##### Parameters:
 
